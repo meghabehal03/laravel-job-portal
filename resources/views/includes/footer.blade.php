@@ -122,7 +122,7 @@
                                 <a href="#" class="pxp-modal-link">Forgot password</a>
                             </div>
                             <div class="mt-4 text-center pxp-modal-small">
-                                New to Indigenous Jobs Hub Canada? <a role="button" class="" data-bs-target="#pxp-signup-modal" data-bs-toggle="modal" data-bs-dismiss="modal">Create an account</a>
+                                New to  Jobs hub portal ? <a role="button" class="" data-bs-target="#pxp-signup-modal" data-bs-toggle="modal" data-bs-dismiss="modal">Create an account</a>
                             </div>
                         </form>
                     </div>

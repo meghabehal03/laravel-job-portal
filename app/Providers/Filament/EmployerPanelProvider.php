@@ -25,7 +25,7 @@ class EmployerPanelProvider extends PanelProvider
         return $panel
             ->id('employer')
             ->path('employer')
-            ->brandName('Indigenous Jobs Hub Canada')
+            ->brandName(' Jobs hub portal ')
             ->profile()
             ->login()
             ->darkMode(true)

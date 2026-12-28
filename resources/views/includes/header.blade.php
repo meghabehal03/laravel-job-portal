@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="{{ asset('assets/css/animate.css') }}">
 <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
 
-        <title>Indigenous Jobs Hub Canada</title>
+        <title> Jobs hub portal </title>
     </head>
     <body>
         <!-- <div class="pxp-preloader"><span>Loading...</span></div> -->
